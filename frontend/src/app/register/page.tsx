@@ -3,7 +3,7 @@ import React, { useState } from 'react'
 import { RegisterData } from '@/types/auth'
 import { useRouter } from 'next/navigation';
 import { useRegister } from '@/hooks/useAuth'
-import { User, Mail, Lock, Calendar, Users, UserPlus, Sparkles } from 'lucide-react'
+import { User, Mail, Lock, Calendar, Users, UserPlus, Sparkles, ChevronDown } from 'lucide-react'
 
 const page = () => {
     const router = useRouter()
@@ -161,9 +161,7 @@ const page = () => {
                                         <option value="O">Other</option>
                                     </select>
                                     <div className="absolute inset-y-0 right-0 pr-4 flex items-center pointer-events-none">
-                                        <svg className="h-5 w-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                                        </svg>
+                                        <ChevronDown className="h-5 w-5 text-gray-400" />
                                     </div>
                                 </div>
                             </div>
